@@ -3,7 +3,6 @@ export buildspec, galahad_error, libgalahad_double, libgalahad_double_64, libgal
 
 using CompilerSupportLibraries_jll
 using libblastrampoline_jll
-using Hwloc_jll
 using MUMPS_seq_jll
 using HSL_jll
 using CUTEst_jll
@@ -149,7 +148,7 @@ JLLWrappers.@declare_executable_product(runwarm_sif_single)
 JLLWrappers.@declare_executable_product(runwcp_sif_double)
 JLLWrappers.@declare_executable_product(runwcp_sif_single)
 function __init__()
-    JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll, libblastrampoline_jll, Hwloc_jll, MUMPS_seq_jll, HSL_jll, CUTEst_jll)
+    JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll, libblastrampoline_jll, MUMPS_seq_jll, HSL_jll, CUTEst_jll)
     JLLWrappers.@init_library_product(
         libgalahad_double,
         "lib/libgalahad_double.dylib",
