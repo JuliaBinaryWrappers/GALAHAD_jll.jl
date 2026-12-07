@@ -1,76 +1,76 @@
 [[GALAHAD]]
 arch = "aarch64"
-git-tree-sha1 = "ac42d1d360fc420de8f0a519ae5aa54ef178d7c6"
+git-tree-sha1 = "debd928fadd8753e276f0a6f60413ab656234b2c"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[GALAHAD.download]]
-    sha256 = "ac48288b57f8c167db70bb0a549296e7be7d4d0652b0a83de9c3fb84f87fd273"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "b863f5de3b8156a19134f24e79b07dcf8812b49db62ad5d487adff80b1023eb0"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "aarch64"
-git-tree-sha1 = "8775152504218a2464f32b9243dc1ac7ee6176c2"
+git-tree-sha1 = "aa9259f9704a5d6b2a2b7b1bcf81cbbbe31dc441"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[GALAHAD.download]]
-    sha256 = "12d54e174bd914125dbff29f4207119e766aeecb2ace4b5381e603b303c297cb"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "b8b3e619ff7408dc3fd27ea9caf94e732f30ece2aefc66861fbf678d7339cbfc"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "powerpc64le"
-git-tree-sha1 = "f6fd39710dab6617446e26b34cf0f54f3c3fb53e"
+git-tree-sha1 = "e22ba80335dd7473587ba3ed03d418aa9bfba88c"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[GALAHAD.download]]
-    sha256 = "86e5e73c55e1bda6e006da8649539c8c617872a590eed5f6c7b65e4eb050bb33"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "da9fab2e3ddc0adc540b6d8f86f258d7c629fab9f30981b3fe34dcbdb95e9ebd"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "riscv64"
-git-tree-sha1 = "4095a6532c82a3850787e61a0da15e2be39dfece"
+git-tree-sha1 = "6332f700f1fe0d0ef67bf50510896bdca84bd2d2"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[GALAHAD.download]]
-    sha256 = "f4910cac42447670181eb327d8794fb5695760379ce7e319dc6404a5fe84a850"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "b12c73235c4ad437f05c91c419a5823bef6b0208cd6001199274b314664e78c2"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "x86_64"
-git-tree-sha1 = "d056cd5fdc90515d6950fe6adebe3c24adf03bc9"
+git-tree-sha1 = "b342252bfdb66ac59d82bdfe4b92c6e164548706"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[GALAHAD.download]]
-    sha256 = "12c1b52ece7abd2f6c2a40c3fb164e0ff377a1261e6b435a7db645f8db21dc50"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "924f7c9ba3ba53c2666ebbc3d272d50172488d28e73dfb91056a3aa97e9a703c"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "x86_64"
-git-tree-sha1 = "a7917a2d4ddf92b912c0d9c30e61eca8c3725699"
+git-tree-sha1 = "25d8f6a610a215be62a18f777da7dca453352dae"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[GALAHAD.download]]
-    sha256 = "92ee6c669421a21c096c799093e84d4469ee6a9b1c092724a1acf3fa3c367bf5"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "a8f49b459f06dffcc581cbe533877403c3262fde5ddded32e50fb1b2e86aabb3"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "x86_64"
-git-tree-sha1 = "546e8feaedd425a6cab27065c0e25383fd9ec5ee"
+git-tree-sha1 = "895c28f9d360452d590d8d934916a933c7a62941"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[GALAHAD.download]]
-    sha256 = "db57791d4d2e64bf85a55021fedcf1255e50f0a90b76c4ff9b9153671a23596a"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "893a402893d1be1eced8b98bb357197443a13931e41cda90a5069a0799170bcd"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[GALAHAD]]
 arch = "x86_64"
-git-tree-sha1 = "e8e35c837ae89f812cfe6ca476380f5ebfda6291"
+git-tree-sha1 = "eafecfd3ed74901f7727ace85d8791e7680be451"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[GALAHAD.download]]
-    sha256 = "6341a9079ff02f46c7c3f2224c1b3ea2ae12cfd7350bbe5d62e4ba8a50baf7e5"
-    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.2+0/GALAHAD.v5.5.2.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "45471053c38851765aaa90722fa4157c453eb812ed0e7a1cfd2486ea3b118c21"
+    url = "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-w64-mingw32-libgfortran5.tar.gz"
